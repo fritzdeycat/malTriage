@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(cat)",
+      "Bash(touch \"C:/Users/thedr/Downloads/MalTriage/tests/__init__.py\")",
+      "Bash(touch \"C:/Users/thedr/Downloads/MalTriage/tests/unit/__init__.py\")",
+      "Bash(touch \"C:/Users/thedr/Downloads/MalTriage/tests/integration/__init__.py\")"
+    ]
+  }
+}
